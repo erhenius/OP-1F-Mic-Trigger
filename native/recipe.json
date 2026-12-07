@@ -1,0 +1,8 @@
+{
+  "name":"mictrig","about":"Mic Trigger: Hum and Hit as a keyboard input, with a fractured-eye ribbon in Inputs.","version":2,"interface":1,"build":"mictrig",
+  "sources":["examples/mictrig/pack.cpp","examples/mictrig/menu.cpp","examples/mictrig/eye.cpp","examples/mictrig/music.cpp","examples/mictrig/core/mic_triggers.cpp","examples/mictrig/core/settings.cpp","examples/mictrig/runtime.cpp","examples/mictrig/arithmetic.o","examples/mictrig/card.s"],
+  "works_with":[],"serves":[],"exports":[],"pictures":[],"marks":[],"named":true,"sum":true,"path":null,
+  "card":{"level":6,"frame":"mt_frame","pick":null,"pictures":false,"input":"mt_input",
+    "folders":[{"shown":false}],
+    "asks":[{"kind":"memory","name":"mictrig","bytes":131072,"align":32},{"kind":"stage","name":"mictrig","point":"master_in","cycles":13000,"listens":true,"memory":"mictrig","process":"mt_process"}]}
+}
